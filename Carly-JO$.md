@@ -1,0 +1,1 @@
+Function Keys (Buttons) F1-F18 to be engrammed for travel, programmed with music, guitar, piano, sound synthesizers, vibes, frequency equalizer. 
