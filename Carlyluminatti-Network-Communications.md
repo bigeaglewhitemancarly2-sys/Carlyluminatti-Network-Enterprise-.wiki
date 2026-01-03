@@ -1,0 +1,1 @@
+Providing, WiFi Hotspot world-wide,calling, video calls, virtual calls, pre-recorded scripting calls, text, messages, email, messaging, telegram, video telegram, all for Communications and keeping everyone connected just $20/Month 
